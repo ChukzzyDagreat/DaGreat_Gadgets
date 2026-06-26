@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DaGreat GADGETS</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+
+<!-- WA SVG SYMBOL -->
+<svg style="display:none">
+  <symbol id="wa-icon" viewBox="0 0 24 24">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.544 5.876L0 24l6.293-1.528A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.017-1.38l-.36-.213-3.735.907.946-3.629-.236-.374A9.818 9.818 0 0112 2.182c5.425 0 9.818 4.393 9.818 9.818S17.425 21.818 12 21.818z"/>
+  </symbol>
+</svg>
+
+<!-- NAV -->
+<nav>
+  <div class="wrap">
+    <div class="nav-inner">
+      <div class="logo">DaGreat<span> GADGETS</span></div>
+      <ul class="nav-links">
+        <li><a href="#catalog">Laptops</a></li>
+        <li><a href="#why">Why us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="https://wa.me/2349031789469" class="wa-btn" target="_blank" rel="noopener">
+        <svg><use href="#wa-icon"/></svg> Order on WhatsApp
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="hero-badge">🎓 Built for students in Delsu and beyond</div>
+      <h1>Quality laptops.<br><em>Student prices.</em><br>Delivered fast.</h1>
+      <p class="hero-sub">
+        Refurbished and affordable laptops sourced for Nigerian university students.
+        Every device tested, verified, and backed by our personal guarantee.
+      </p>
+      <div class="hero-btns">
+        <a href="#catalog" class="btn-wa-lg">
+          <svg><use href="#wa-icon"/></svg> Browse &amp; Order Now
+        </a>
+        <a href="#why" class="btn-ghost">How it works →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="trust-pills">
+        <div class="pill green">✔ 100% tested</div>
+        <div class="pill green">✔ Warranty included</div>
+        <div class="pill purple">⚡ super fast delivery (Delta)</div>
+        <div class="pill">📦 Installment plans available</div>
+      </div>
+      <div class="featured-item">
+        <div class="fi-label">⭐ Most popular this week</div>
+        <div class="fi-name">Dell Latitude 7400 — Core i7</div>
+        <div class="fi-spec">8GB RAM · 256GB SSD · 14" FHD · Windows 11<br>Perfect for programming, research &amp; design</div>
+        <div>
+          <span class="fi-old">₦195,000</span>
+          <span class="fi-price">₦155,000</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="wrap">
+  <div class="stats-bar">
+    <div class="stat-box"><div class="stat-n">200+</div><div class="stat-l">Students served</div></div>
+    <div class="stat-box"><div class="stat-n">48h</div><div class="stat-l">Avg. delivery time</div></div>
+    <div class="stat-box"><div class="stat-n">100%</div><div class="stat-l">Devices tested</div></div>
+    <div class="stat-box"><div class="stat-n">4.9★</div><div class="stat-l">Customer rating</div></div>
+  </div>
+</div>
+
+<hr class="div">
+
+<!-- CATALOG -->
+<div class="wrap">
+  <section id="catalog">
+    <p class="sec-label">Current stock</p>
+    <p class="sec-title">Available laptops</p>
+    <p class="sec-sub">All prices in Naira. DM on WhatsApp to check availability or negotiate.</p>
+
+    <div class="filter-row">
+      <button class="filter-btn active" onclick="filterProducts('all',this)">All</button>
+      <button class="filter-btn" onclick="filterProducts('dell',this)">Dell</button>
+      <button class="filter-btn" onclick="filterProducts('hp',this)">HP</button>
+      <button class="filter-btn" onclick="filterProducts('thinkpad',this)">ThinkPad</button>
+      <button class="filter-btn" onclick="filterProducts('budget',this)">Under ₦100k</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img">💻<span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 7400 i7</div>
+          <div class="product-specs">Core i7 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Windows 11 · 8hr battery</div>
+          <div class="product-price-row"><span class="product-price">₦155,000</span><span class="product-old">₦195,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img">💻<span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 5490 i5</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" HD · Windows 11</div>
+          <div class="product-price-row"><span class="product-price">₦95,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img">💻<span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G5</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦90,000</span><span class="product-old">₦115,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad T480 i5</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Dual battery</div>
+          <div class="product-price-row"><span class="product-price">₦105,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img">💻<span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP ProBook 450 G6</div>
+          <div class="product-specs">Core i3 8th Gen · 4GB RAM · 1TB HDD · 15.6" · Good for everyday tasks</div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<hr class="div">
+
+<!-- WHY US -->
+<div class="wrap">
+  <section id="why">
+    <p class="sec-label">Why students choose us</p>
+    <p class="sec-title">Simple. Trusted. Fast.</p>
+    <p class="sec-sub">No showroom overhead means lower prices — and we know what students actually need.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🔬</div>
+        <div class="why-title">Every device tested</div>
+        <div class="why-desc">Battery, ports, screen, keyboard — everything is checked before it reaches you. No hidden faults.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💸</div>
+        <div class="why-title">Student-honest pricing</div>
+        <div class="why-desc">No inflated store markups. Prices you can compare anywhere. Installment options for tight budgets.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <div class="why-title">Same-day in Lagos</div>
+        <div class="why-desc">Order before 2pm and receive your laptop same day within Lagos. Other states in 24–48 hours.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🛡️</div>
+        <div class="why-title">30-day guarantee</div>
+        <div class="why-desc">If anything goes wrong within 30 days of purchase, we'll fix or replace it. No questions asked.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<hr class="div">
+
+<!-- REVIEWS -->
+<div class="wrap">
+  <section id="reviews">
+    <p class="sec-label">What students say</p>
+    <p class="sec-title">Reviews</p>
+    <div class="testi-grid">
+      <div class="testi">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Got a Dell Latitude for 150k, it's faster than my coursemate's brand new HP he bought for 280k. This guy knows his stuff."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">TK</div>
+          <div><div class="testi-name">Tunde K.</div><div class="testi-school">LASU, 300L Engineering</div></div>
+        </div>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Delivery was same day, laptop came with charger, bag, and a free mouse. Battery lasts my whole school day. 10/10."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">AM</div>
+          <div><div class="testi-name">Amaka M.</div><div class="testi-school">UNILAG, 200L Sciences</div></div>
+        </div>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Needed a laptop for my coding bootcamp urgently. Paid at noon, had the ThinkPad by 5pm. Clean machine, no issues."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">BD</div>
+          <div><div class="testi-name">Biodun D.</div><div class="testi-school">YABATECH, ND2 Computing</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<hr class="div">
+
+<!-- FAQ -->
+<div class="wrap">
+  <section id="faq">
+    <p class="sec-label">Got questions?</p>
+    <p class="sec-title">Frequently asked</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Are these laptops new or fairly used? <span class="faq-icon">+</span></div>
+        <div class="faq-a">They're grade-A refurbished — meaning they've been used before, cleaned, tested, and are in excellent working condition. This is why they cost far less than new units while performing just as well.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can I pay in installments? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Yes! We offer flexible payment plans for students. You pay a deposit (usually 50%) and clear the balance within an agreed timeframe. Message us on WhatsApp to discuss.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you deliver outside Lagos? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Yes, we ship nationwide via GIG Logistics or Courier Plus. Delivery to most states takes 24–72 hours. Shipping cost depends on your location and will be added to your order total.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What if my laptop develops a fault? <span class="faq-icon">+</span></div>
+        <div class="faq-a">All laptops come with a 30-day warranty from us. If a fault develops within this period that wasn't caused by physical damage, we'll repair or replace the device at no cost to you.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Which laptop is best for programming / CS students? <span class="faq-icon">+</span></div>
+        <div class="faq-a">For programming and computer science, we recommend the Dell Latitude 7400 i7 or ThinkPad T480. Both have strong processors, 8GB RAM, and SSD storage — which makes a huge difference for coding, running virtual machines, or multiple tabs.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CTA -->
+<div class="wrap">
+  <div class="cta-box">
+    <h2>Ready to get your laptop?</h2>
+    <p>Message us on WhatsApp — describe your budget and what you'll use it for. We'll find the right match for you.</p>
+    <a href="https://wa.me/2349031789469?text=Hi!%20I%20want%20to%20order%20a%20laptop" class="btn-wa-lg" target="_blank" rel="noopener" style="display:inline-flex;margin:0 auto">
+      <svg><use href="#wa-icon"/></svg> Chat with us on WhatsApp
+    </a>
+  </div>
+</div>
+
+<div class="wrap">
+  <footer>
+    <span class="footer-logo">DaGreat GADGETS</span>
+    <span>DMs open 8am – 9pm daily · Delta, Nigeria 🇳🇬</span>
+    <a href="https://wa.me/2349031789469" target="_blank" rel="noopener" style="color:var(--wa);display:flex;align-items:center;gap:5px;font-size:13px">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="#25D366"><use href="#wa-icon"/></svg> WhatsApp us
+    </a>
+  </footer>
+</div>
+
+<!-- FLOATING WA BUTTON -->
+<a class="float-wa" href="https://wa.me/2349031789469" target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><use href="#wa-icon"/></svg>
+</a>
+
+<script src="app.js"></script>
+</body>
+</html>
