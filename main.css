@@ -145,17 +145,19 @@ section{padding:56px 0}
 .product-card:hover{color:var(--accent);transform:translateY(-3px);box-shadow:0 8px 32px rgba(0,0,0,.35)}
 .product-card.hidden{display:none}
 .product-img{
-  heigh:150px;background:var(--surface2);
+  height:150px;background:var(--surface2);
   display:flex;align-items:center;justify-content:center;
   position:relative;
 }
 .product-img img{
   width: 75%;
-  filter: drop-shadow(0 1px 20px #ff000073) scale(1.7);
+  filter: drop-shadow(0 1px 20px #ff000073);
+  transform: scale(1.7);
   transition: .3s ease;
 }
 .product-card:hover img{
-  filter: drop-shadow(0 1px 20px #27272773) scale(1.1);
+  filter: drop-shadow(0 1px 20px #27272773);
+  transform: scale(1.1);
 
 }
 .sale-tag{
