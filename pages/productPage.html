@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/main.css">
+    <title>Document</title>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <div class="nav-inner">
+      <div class="logo"><img src="/images/logo.jpg" alt="logo"><div class="text"><span>DaGreat</span><span>GADGETS</span></div></div>
+      
+      <a href="https://wa.me/2349031789469" class="wa-btn" target="_blank" rel="noopener">
+        <svg><use href="#wa-icon"/></svg> Order on WhatsApp
+      </a>
+    </div>
+    <a href="/index.html" class="homeBtn">Home</a>
+  </div>
+</nav>
+
+
+    <div class="wrap">
+  <section id="catalog">
+    <p class="sec-label">Current stock</p>
+    <p class="sec-title">Available laptops</p>
+    <p class="sec-sub">All prices in Naira. DM on WhatsApp to check availability or negotiate.</p>
+
+    <div class="filter-row">
+      <button class="filter-btn active" onclick="filterProducts('all',this)">All</button>
+      <button class="filter-btn" onclick="filterProducts('dell',this)">Dell</button>
+      <button class="filter-btn" onclick="filterProducts('hp',this)">HP</button>
+      <button class="filter-btn" onclick="filterProducts('thinkpad',this)">ThinkPad</button>
+      <button class="filter-btn" onclick="filterProducts('budget',this)">Under ₦100k</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><a href="/images/hero pc.png"><img src="/images/hero pc.png" alt=""></a><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/hero pc.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">-20%</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Dell Latitude 3190</div>
+          <div class="product-specs">Intel PEntium sIlver · 8GB RAM · 128GB SSD · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦180,000</span><span class="product-old">₦240,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 7400 i7 — ₦155,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dell">
+        <div class="product-img"><img src="/images/dell latitude 7300.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">Dell</div>
+          <div class="product-name">Inspiron 15 5570</div>
+          <div class="product-specs">Intel core i7 8th Gen · 8GB RAM · 256GB SSD · x360 · Windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦360,000</span></div>
+          <button class="order-btn" onclick="orderWA('Dell Latitude 5490 i5 — ₦95,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 840.png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">HP EliteBook 840 G6</div>
+          <div class="product-specs">Core i5 8th Gen · 8GB RAM · 256GB SSD · 14" FHD · Backlit keyboard</div>
+          <div class="product-price-row"><span class="product-price">₦430,000</span><span class="product-old">₦520,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP EliteBook 840 G5 — ₦90,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img"><img src="/images/folio 9370m .png" alt=""><span class="avail-tag yes">In stock</span><span class="sale-tag">HOT</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook Folio 9370m</div>
+          <div class="product-specs">Intel core i5 · 8GB RAM · SSHD (hybrid) 500GB ROM · Keyboard light · windows 11 Pro</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span> <span class="product-old">₦250,000</span></div>
+          <button class="order-btn" onclick="orderWA('ThinkPad T480 i5 — ₦105,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hp budget">
+        <div class="product-img"><img src="/images/elitebook 1030.png" alt=""><span class="avail-tag yes">In stock</span></div>
+        <div class="product-body">
+          <div class="product-cat">HP</div>
+          <div class="product-name">Elitebook 1030 G4</div>
+          <div class="product-specs">Intel core i5 8th Gen · 16GB RAM · 256GB ROM · x360 inger print </div>
+          <div class="product-price-row"><span class="product-price">₦65,000</span></div>
+          <button class="order-btn" onclick="orderWA('HP ProBook 450 G6 — ₦65,000')">
+            <svg><use href="https://wa.me/2349031789469"/></svg> Order on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="thinkpad">
+        <div class="product-img">💻<span class="avail-tag no">Sold out</span></div>
+        <div class="product-body">
+          <div class="product-cat">Lenovo ThinkPad</div>
+          <div class="product-name">ThinkPad X1 Carbon i7</div>
+          <div class="product-specs">Core i7 8th Gen · 16GB RAM · 512GB SSD · 14" FHD · Ultra-slim</div>
+          <div class="product-price-row"><span class="product-price">₦210,000</span></div>
+          <button class="order-btn sold" disabled>Sold out — Join waitlist</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- CTA -->
+<div class="wrap">
+  <div class="cta-box">
+    <h2>Can't find your spec?</h2>
+    <p>Message us on WhatsApp — describe what you want, what you'll use it for, and your budget. We'll find the right match for you.</p>
+    <a href="https://wa.me/2349031789469?text=Hi!%20I%20want%20to%20order%20a%20laptop" class="btn-wa-lg" target="_blank" rel="noopener" style="display:inline-flex;margin:0 auto">
+      <svg><use href="#wa-icon"/></svg> Chat with us on WhatsApp
+    </a>
+  </div>
+</div>
+
+<div class="wrap">
+  <footer>
+    <span class="footer-logo">DaGreat GADGETS</span>
+    <span>DMs open 8am – 9pm daily · Delta, Nigeria 🇳🇬</span>
+    <a href="https://wa.me/2349031789469" target="_blank" rel="noopener" style="color:var(--wa);display:flex;align-items:center;gap:5px;font-size:13px">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="#25D366"><use href="#wa-icon"/></svg> WhatsApp us
+    </a>
+  </footer>
+</div>
+
+
+<!-- FLOATING WA BUTTON -->
+<a class="float-wa" href="https://wa.me/2349031789469" target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><use href="#wa-icon"/></svg>
+</a>
+
+<script src="/app.js"></script>
+</body>
+</html>

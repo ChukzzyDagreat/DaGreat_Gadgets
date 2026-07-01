@@ -10,7 +10,7 @@ function filterProducts(cat, btn){
 
 function orderWA(product){
   const msg = encodeURIComponent(`Hi! I'm interested in the ${product}. Is it available?`);
-  window.open(`https://wa.me/234XXXXXXXXXX?text=${msg}`, '_blank');
+  window.open(`https://wa.me/2349031789469?text=${msg}`, '_blank');
 }
 
 function toggleFaq(el){
