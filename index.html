@@ -23,26 +23,32 @@
   <div class="wrap">
     <div class="nav-inner">
       <div class="logo"><img src="images/logo.jpg" alt="logo"><div class="text"><span>DaGreat</span><span>GADGETS</span></div></div>
-      <ul class="nav-links">
+      <ul class="nav-links" id="navLinks">
+        <p class="closeBtn" id="closeNav">&times;</p>
         <li><a href="#catalog">Laptops</a></li>
+        <li><a href="./pages/productPage.html">Show Room</a></li>
         <li><a href="#why">Why us</a></li>
         <li><a href="#reviews">Reviews</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
-      <a href="https://wa.me/2349031789469" class="wa-btn" target="_blank" rel="noopener">
-        <svg><use href="#wa-icon"/></svg> Order on WhatsApp
-      </a>
+
+      <div class="right">
+        <a href="https://wa.me/2349031789469" class="wa-btn" target="_blank" rel="noopener">
+          <svg><use href="#wa-icon"/></svg><span> Order on WhatsApp</span>
+        </a>
+        <div id="openNav" class="menuBtn"><p>&equiv;</p></div>
+      </div>
     </div>
   </div>
 </nav>
 
 <!-- HERO -->
+<div class="heroBg"></div>
 <div class="wrap">
   <div class="hero">
-    <div class="heroBg"></div>
     <img src="images/hero pc.png" class="heroImage" alt="dell">
-    <div>
-      <div class="hero-badge">Built for students in Delsu and beyond</div>
+    <div class="text">
+      <div class="hero-badge"><p>Built for students in Delsu and beyond</p></div>
       <h1>Quality laptops.<br><em>Student prices.</em><br>Delivered fast.</h1>
       <p class="hero-sub">
         Affordable laptops sourced for university students, office workers, developers etc.
@@ -50,16 +56,16 @@
       </p>
       <div class="hero-btns">
         <a href="#catalog" class="btn-wa-lg">
-          <svg><use href="#wa-icon"/></svg> Browse &amp; Order Now
+          <svg><use href="#wa-icon"/></svg><span> Browse &amp; Order Now</span>
         </a>
-        <a href="#why" class="btn-ghost">How it works →</a>
+        <a href="#how" class="btn-ghost">How it works</a>
       </div>
     </div>
     <div class="hero-visual">
       <div class="trust-pills">
         <div class="pill green">✔ 100% tested</div>
         <div class="pill green">✔ Warranty included</div>
-        <div class="pill purple">✔ super fast delivery (Delta)</div>
+        <div class="pill purple">✔ super fast delivery (Delta & beyond)</div>
         <div class="pill">✔ Installment plans available</div>
       </div>
       <div class="featured-item">
@@ -341,27 +347,27 @@
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Do you deliver outside Delta? <span class="faq-icon">+</span></div>
-        <div class="faq-a">Yes, we ship nationwide via GIG Logistics or Courier Plus. Delivery to most states takes 24–72 hours. Shipping cost depends on your location and will be added to your order total.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">What if my laptop develops a fault? <span class="faq-icon">+</span></div>
-        <div class="faq-a">All laptops come with a 2-weeks warranty from us. If a fault develops within this period that wasn't caused by physical damage, we'll repair or replace the device at no cost to you.</div>
+        <div class="faq-a">Yes, we deliver to you anywhere within Nigeria. Delivery to most states takes 24–72 hours. Delivery is completely FREE!!! only within Delta region, little token will be charged for any delivery outside the Delta</div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Which laptop is best for programming / CS students? <span class="faq-icon">+</span></div>
         <div class="faq-a">For programming and computer science, we recommend the Dell Latitude 7400 i7 or ThinkPad T480. Both have strong processors, 8GB RAM, and SSD storage — which makes a huge difference for coding, running virtual machines, or multiple tabs.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What if my laptop develops a fault? <span class="faq-icon">+</span></div>
+        <div class="faq-a">All laptops come with a 2-weeks warranty from us. If a fault develops within this period that wasn't caused by physical damage, we'll repair or replace the device at no cost to you.</div>
       </div>
     </div>
   </section>
 </div>
 
 <!-- CTA -->
-<div class="wrap">
+<div class="wrap" id="how">
   <div class="cta-box">
     <h2>Ready to get your laptop?</h2>
     <p>Message us on WhatsApp — describe your budget and what you'll use it for. We'll find the right match for you.</p>
     <a href="https://wa.me/2349031789469?text=Hi!%20I%20want%20to%20order%20a%20laptop" class="btn-wa-lg" target="_blank" rel="noopener" style="display:inline-flex;margin:0 auto">
-      <svg><use href="#wa-icon"/></svg> Chat with us on WhatsApp
+      <svg><use href="#wa-icon"/></svg> Drop us a DM
     </a>
   </div>
 </div>

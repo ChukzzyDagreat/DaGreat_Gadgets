@@ -8,6 +8,18 @@ function filterProducts(cat, btn){
   });
 }
 
+//Nav opening and close
+const openNav = document.getElementById('openNav');
+const closeNav = document.getElementById('closeNav');
+const navLinks = document.getElementById('navLinks');
+
+openNav.addEventListener('click', ()=>{
+  navLinks.style.display = 'flex';
+})
+closeNav.addEventListener('click', ()=>{
+  navLinks.style.display = 'none';
+})
+
 function orderWA(product){
   const msg = encodeURIComponent(`Hi! I'm interested in the ${product}. Is it available?`);
   window.open(`https://wa.me/2349031789469?text=${msg}`, '_blank');
